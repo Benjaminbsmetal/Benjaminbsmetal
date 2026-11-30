@@ -41,7 +41,7 @@ J'aime apprendre, expérimenter et relever de nouveaux défis techniques.
 ## Mes projets
 | Projet | Description |
 |---|---|
-|(Benjaminbsmetal....lien github.. | Travaux pratiques de la formation |
+|product-parfum | Travaux pratiques de la formation |
 
 ## Mes objectis
 - Approfondir mes connaissances en Javascript
