@@ -42,6 +42,7 @@ J'aime apprendre, expérimenter et relever de nouveaux défis techniques.
 | Projet | Description |
 |---|---|
 |[product-parfum](https://github.com/Benjaminbsmetal/frontend-mentor/tree/7e523488e3fccfee3dd4a78321df5667544b651c/product-parfum) | Travaux pratiques de la formation |
+|card victorrn| --- |
 
 ## Mes objectis
 - Approfondir mes connaissances en Javascript
