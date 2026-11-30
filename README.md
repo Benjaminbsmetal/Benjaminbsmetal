@@ -41,7 +41,7 @@ J'aime apprendre, expérimenter et relever de nouveaux défis techniques.
 ## Mes projets
 | Projet | Description |
 |[product-parfum](https://github.com/Benjaminbsmetal/frontend-mentor/tree/7e523488e3fccfee3dd4a78321df5667544b651c/product-parfum) | travaux github |
-
+|---|---|
 |[profile-card-victor](https://github.com/Benjaminbsmetal/frontend-mentor/tree/7e523488e3fccfee3dd4a78321df5667544b651c/profile-card-victor) | exercices github |
 |---|---|
 
