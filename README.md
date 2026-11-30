@@ -27,7 +27,7 @@ J'aime apprendre, expérimenter et relever de nouveaux défis techniques.
 - 🖥️ En formation DWWM
 - 🎓 Développement Back-end et Front-end
 - En constante progression
-- Objectif : Devenir une star du code
+- Objectif : Devenir une expert en code
 
 ## Mes compétences
 **Langage et technologie**
